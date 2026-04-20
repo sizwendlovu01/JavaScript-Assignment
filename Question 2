@@ -1,0 +1,16 @@
+// Convert string to number
+let str = "25";
+let num = Number(str);
+
+console.log("Converted Number:", num);
+
+// Values to test
+let values = [0, "", "hello", null, undefined, NaN];
+
+values.forEach(value => {
+  if (value) {
+    console.log(value, "is Truthy");
+  } else {
+    console.log(value, "is Falsy");
+  }
+});

@@ -1,0 +1,9 @@
+function greetingBot(name, isMorning) {
+  return isMorning 
+    ? `Good morning, ${name}!` 
+    : `Hello, ${name}!`;
+}
+
+// Testing the function
+console.log(greetingBot("Mbappe", true));
+console.log(greetingBot("John", false));

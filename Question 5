@@ -1,0 +1,18 @@
+// Arrays
+let arr1 = [1, 2, 3];
+let arr2 = [4, 5, 6];
+
+// Merge using spread operator
+let combined = [...arr1, ...arr2];
+
+console.log("Combined Array:", combined);
+
+// Pattern printing
+let rows = 5;
+
+for (let i = 1; i <= rows; i++) {
+  let spaces = " ".repeat((rows - i) * 3);
+  let stars = "*    ".repeat(i);
+
+  console.log(spaces + stars);
+}

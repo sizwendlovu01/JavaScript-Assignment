@@ -1,0 +1,23 @@
+// Create object
+let post = {
+  username: "Mbappe",
+  caption: "Learning JavaScript is fun!",
+  likes: 0,
+  comments: ["Nice post!", "Keep going!", "🔥"],
+
+  // Method to add like
+  addLike: function () {
+    this.likes++;
+  }
+};
+
+// Add likes
+post.addLike();
+post.addLike();
+
+// Destructuring
+let { username, caption } = post;
+
+console.log("Username:", username);
+console.log("Caption:", caption);
+console.log("Likes:", post.likes);
